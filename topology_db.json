@@ -1,0 +1,86 @@
+{
+    "areas": {
+        "1111": {
+            "name": "Fabric-A",
+            "type": "aci"
+        },
+        "1112": {
+            "name": "Core-A",
+            "type": "Nexus Standalone"
+        }
+    },
+    "nodes" : {
+        "0001": {
+            "name": "LF101",
+            "type": "aci",
+            "area": "Fabric-A",
+            "ip": "10.1.1.1",
+            "neighbors": [
+                {
+                    "id": "0003",
+                    "interface": "Eth1/49"
+                }
+            ]
+        },
+        "0002": {
+            "name": "LF121",
+            "type": "aci",
+            "area": "Fabric-A",
+            "ip": "10.1.1.9",
+            "neighbors": [
+                {
+                    "id": "0004",
+                    "interface": "Eth1/32"
+                },
+                {
+                    "id": "0003",
+                    "interface": "Eth1/49"
+                }
+            ]
+        },
+        "0003": {
+            "name": "DSP601",
+            "type": "aci",
+            "area": "Fabric-A",
+            "ip": "10.1.1.27",
+            "neighbors": [
+                {
+                    "id": "0002",
+                    "interface": "Eth1/5"
+                },
+                {
+                    "id": "0001",
+                    "interface": "Eth1/1"
+                },
+                {
+                    "id": "0001",
+                    "interface": "Eth1/6"
+                }
+            ]
+        },
+        "0004": {
+            "name": "Host-Breakout",
+            "type": "Nexus Standalone",
+            "area": "Core-A",
+            "ip": "10.1.1.8",
+            "neighbors": [
+                {
+                    "id": "0002",
+                    "interface": "Eth1/32"
+                }
+            ]
+        },
+        "0005": {
+            "name": "LF122",
+            "type": "aci",
+            "area": "Fabric-A",
+            "ip": "10.1.1.7",
+            "neighbors": [
+                {
+                    "id": "0003",
+                    "interface": "Eth1/49"
+                }
+            ]
+        }
+    }
+}

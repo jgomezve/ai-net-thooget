@@ -1,0 +1,10 @@
+langgraph==0.5.1
+langchain_openai
+langchain==0.3.25
+dotenv==0.9.9
+langchain_community==0.3.23
+langchain-aws==0.2.27
+flake8==7.2.0
+unicon==24.11
+webexpythonsdk==2.0.4
+webex_bot==1.0.4

@@ -1,0 +1,10 @@
+{
+    "dependencies": ["."],
+    "graphs": {
+        "topo_graph": "graphs/graph_topology.py:topology_graph",
+        "aci_graph": "graphs/graph_aci.py:aci_graph",
+        "root_graph": "graphs/graph_root.py:validator_graph"
+        
+    },
+    "env": ".env"
+}
